@@ -1,23 +1,22 @@
-AVENGERS CAR STICKERS - STATIC MULTI-PAGE WEBSITE
+AVENGERS CAR STICKERS — STATIC WEBSITE
 
-PAGES
-- index.html   Home
-- about.html   About the brand
-- stickers.html Sticker collections / sample catalogue
-- gallery.html Inspiration gallery placeholders
-- contact.html Enquiry form
+Files:
+- index.html       Home page
+- products.html    Product categories
+- about.html       About the brand
+- contact.html     Contact / enquiry page
+- assets/          Logo, CSS and JavaScript
 
 HOW TO USE
-1. Extract the ZIP file.
-2. Open index.html in a web browser, or upload the entire folder to any static web host.
-3. Keep assets/logo.png in the assets folder; the pages use this file for the brand logo.
+1. Extract this ZIP file.
+2. Open index.html in a web browser.
+3. To publish, upload the complete folder to any static web host.
 
 CUSTOMIZE BEFORE PUBLISHING
-- Replace the sample email address hello@avengerscarstickers.com in script.js and contact.html.
-- Add your phone / WhatsApp number and business address in contact.html.
-- Replace sample catalogue descriptions, pricing and gallery placeholders with your real products and photos.
-- Update the page title and descriptions if needed.
+- In contact.html, replace your-email@example.com and the sample contact details.
+- The contact form uses mailto: and has no database or server-side storage.
+- Product names and descriptions are editable directly in products.html.
+- The homepage uses a remotely hosted Unsplash background image; internet is required for that image.
+- The logo supplied in the conversation is saved as assets/avengers-logo.png.
 
-TECHNOLOGY
-Plain HTML, CSS and vanilla JavaScript. No database, backend, login or build tools.
-The contact form uses a mailto link, so it opens the visitor's configured email application.
+This is a plain HTML/CSS/JavaScript website. No database, framework or build step is required.
